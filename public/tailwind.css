@@ -1,0 +1,44 @@
+/* Prebuilt minimal Tailwind layer (subset) for quick start. For full power, rebuild as needed. */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Fallback minimal styles if Tailwind not processed (keep simple) */
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Cantarell,Noto Sans,sans-serif}
+.bg-white{background:#fff}
+.bg-gray-50{background:#f9fafb}
+.border-b{border-bottom:1px solid #e5e7eb}
+.border-t{border-top:1px solid #e5e7eb}
+.text-gray-900{color:#111827}
+.text-gray-600{color:#4b5563}
+.text-sm{font-size:.875rem}
+.text-xl{font-size:1.25rem}
+.font-semibold{font-weight:600}
+.rounded{border-radius:.375rem}
+.px-3{padding-left:.75rem;padding-right:.75rem}
+.py-1\.5{padding-top:.375rem;padding-bottom:.375rem}
+.py-4{padding-top:1rem;padding-bottom:1rem}
+.py-6{padding-top:1.5rem;padding-bottom:1.5rem}
+.px-4{padding-left:1rem;padding-right:1rem}
+.max-w-7xl{max-width:80rem}
+.mx-auto{margin-left:auto;margin-right:auto}
+.min-h-screen{min-height:100vh}
+.flex{display:flex}
+.items-center{align-items:center}
+.justify-between{justify-content:space-between}
+.gap-4{gap:1rem}
+.bg-blue-600{background:#2563eb;color:#fff}
+.hover\:bg-blue-700:hover{background:#1d4ed8}
+.bg-gray-100{background:#f3f4f6}
+.hover\:bg-gray-200:hover{background:#e5e7eb}
+.border{border:1px solid #e5e7eb}
+.rounded-md{border-radius:.375rem}
+.w-full{width:100%}
+.mt-6{margin-top:1.5rem}
+.mb-2{margin-bottom:.5rem}
+.grid{display:grid}
+.grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.gap-6{gap:1.5rem}
+
+

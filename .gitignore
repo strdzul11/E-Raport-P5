@@ -1,0 +1,14 @@
+/vendor/
+composer.lock
+.env
+public/uploads/*
+!public/uploads/.gitkeep
+!public/uploads/school/
+!public/uploads/school/.gitkeep
+logs/*.log
+!logs/.htaccess
+backups/*
+!backups/.htaccess
+downloads/*
+!downloads/.gitkeep
+scratch/

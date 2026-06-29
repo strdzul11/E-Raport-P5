@@ -1,0 +1,179 @@
+/* Dark Mode Fixes for E-Raport SMP */
+
+/* Fix text contrast issues in dark mode */
+.dark .text-gray-600 {
+    color: rgb(203 213 225) !important; /* slate-300 */
+}
+
+.dark .text-gray-700 {
+    color: rgb(226 232 240) !important; /* slate-200 */
+}
+
+.dark .text-gray-800 {
+    color: rgb(241 245 249) !important; /* slate-100 */
+}
+
+.dark .text-gray-900 {
+    color: rgb(248 250 252) !important; /* slate-50 */
+}
+
+/* Fix background contrast */
+.dark .bg-gray-50 {
+    background-color: rgb(30 41 59) !important; /* slate-800 */
+}
+
+.dark .bg-gray-100 {
+    background-color: rgb(51 65 85) !important; /* slate-700 */
+}
+
+.dark .bg-white {
+    background-color: rgb(30 41 59) !important; /* slate-800 */
+}
+
+/* Fix border colors */
+.dark .border {
+    border-color: rgb(71 85 105) !important; /* slate-600 */
+}
+
+.dark .border-gray-200 {
+    border-color: rgb(71 85 105) !important; /* slate-600 */
+}
+
+.dark .border-gray-300 {
+    border-color: rgb(100 116 139) !important; /* slate-500 */
+}
+
+/* Fix input and form elements */
+.dark input[type="text"],
+.dark input[type="email"],
+.dark input[type="password"],
+.dark textarea,
+.dark select {
+    background-color: rgb(30 41 59) !important; /* slate-800 */
+    color: rgb(248 250 252) !important; /* slate-50 */
+    border-color: rgb(71 85 105) !important; /* slate-600 */
+}
+
+.dark input[type="text"]:focus,
+.dark input[type="email"]:focus,
+.dark input[type="password"]:focus,
+.dark textarea:focus,
+.dark select:focus {
+    border-color: rgb(59 130 246) !important; /* blue-500 */
+    box-shadow: 0 0 0 3px rgb(59 130 246 / 0.1) !important;
+}
+
+/* Fix placeholder text */
+.dark input::placeholder,
+.dark textarea::placeholder {
+    color: rgb(148 163 184) !important; /* slate-400 */
+}
+
+/* Fix button hover states */
+.dark .hover\:bg-gray-200:hover {
+    background-color: rgb(51 65 85) !important; /* slate-700 */
+}
+
+.dark .hover\:bg-gray-100:hover {
+    background-color: rgb(51 65 85) !important; /* slate-700 */
+}
+
+/* Fix table headers and cells */
+.dark th {
+    color: rgb(248 250 252) !important; /* slate-50 */
+}
+
+.dark td {
+    color: rgb(248 250 252) !important; /* slate-50 */
+}
+
+/* Fix success/error messages */
+.dark .bg-green-100 {
+    background-color: rgb(20 83 45) !important; /* green-900 */
+}
+
+.dark .text-green-700 {
+    color: rgb(34 197 94) !important; /* green-500 */
+}
+
+.dark .border-green-400 {
+    border-color: rgb(34 197 94) !important; /* green-500 */
+}
+
+.dark .bg-red-100 {
+    background-color: rgb(127 29 29) !important; /* red-900 */
+}
+
+.dark .text-red-700 {
+    color: rgb(239 68 68) !important; /* red-500 */
+}
+
+.dark .border-red-400 {
+    border-color: rgb(239 68 68) !important; /* red-500 */
+}
+
+/* Fix blue accent colors */
+.dark .bg-blue-50 {
+    background-color: rgb(30 58 138) !important; /* blue-900 */
+}
+
+.dark .text-blue-700 {
+    color: rgb(96 165 250) !important; /* blue-400 */
+}
+
+.dark .text-blue-800 {
+    color: rgb(147 197 253) !important; /* blue-300 */
+}
+
+.dark .border-blue-200 {
+    border-color: rgb(30 58 138) !important; /* blue-900 */
+}
+
+/* Fix button colors */
+.dark .bg-blue-100 {
+    background-color: rgb(30 58 138) !important; /* blue-900 */
+}
+
+.dark .text-blue-700 {
+    color: rgb(96 165 250) !important; /* blue-400 */
+}
+
+.dark .bg-red-100 {
+    background-color: rgb(127 29 29) !important; /* red-900 */
+}
+
+.dark .text-red-700 {
+    color: rgb(239 68 68) !important; /* red-500 */
+}
+
+/* Fix code blocks and monospace text */
+.dark .font-mono {
+    background-color: rgb(15 23 42) !important; /* slate-900 */
+    color: rgb(226 232 240) !important; /* slate-200 */
+}
+
+/* Ensure proper contrast for all text elements */
+.dark * {
+    color-scheme: dark;
+}
+
+/* Fix any remaining low contrast issues */
+.dark .text-slate-500 {
+    color: rgb(148 163 184) !important; /* slate-400 */
+}
+
+.dark .text-slate-600 {
+    color: rgb(203 213 225) !important; /* slate-300 */
+}
+
+.dark .text-slate-700 {
+    color: rgb(226 232 240) !important; /* slate-200 */
+}
+
+.dark .text-slate-800 {
+    color: rgb(241 245 249) !important; /* slate-100 */
+}
+
+.dark .text-slate-900 {
+    color: rgb(248 250 252) !important; /* slate-50 */
+}
